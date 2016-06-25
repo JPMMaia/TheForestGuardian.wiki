@@ -1,19 +1,17 @@
-# Items
+# Storyline items
 
-## Storyline items
+## Kitsune
 
-### Kitsune
+## Grandfather Letter
 
-### Grandfather Letter
+# Weapons
 
-## Weapons
+## Ragnarok
 
-### Ragnarok
+## Slicer
 
-### Slicer
+# Miscellaneous
 
-## Miscellaneous
+## Portal
 
-### Portal
-
-### Checkpoints
+## Checkpoints
