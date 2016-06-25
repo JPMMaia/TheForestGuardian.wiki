@@ -6,4 +6,5 @@
     3. [Game Mechanics](Game-Mechanics)
     4. [Art](Art)
     5. [Sound](Sound)
-4. [Download](Download)
+4. [Video](Video)
+5. [Download](Download)
