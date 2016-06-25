@@ -1,7 +1,5 @@
-# Game Interface
+# Main Menu
 
-## Main Menu
+# Inventory
 
-## Inventory
-
-## Player HUD
+# Player HUD
