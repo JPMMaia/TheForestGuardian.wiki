@@ -1,1 +1,1 @@
-`<a href="Game-Concept-Document">Game Concept Document</a>`
+[Game Design Document](Game-Design-Document)
