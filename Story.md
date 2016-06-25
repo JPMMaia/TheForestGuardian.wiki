@@ -2,7 +2,7 @@
 
 ## Characters
 
-### Main Character
+### Tork
 
 ### Grandfather
 
