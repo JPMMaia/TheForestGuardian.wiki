@@ -1,1 +1,1 @@
-sidebar
+`<a href="Game-Concept-Document">Game Concept Document</a>`
