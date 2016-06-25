@@ -1,13 +1,13 @@
-## Characters
+# Characters
 
-### Tork
+## Tork
 
-### Grandfather
+## Grandfather
 
-### Lanters
+## Lanters
 
-### Quinns
+## Quinns
 
-### Burning Masher
+## Burning Masher
 
-### Slimmer
+## Slimmer
