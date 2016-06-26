@@ -40,7 +40,7 @@
 
 ## Ragnarok
 
-![Ragnarok](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Ragnarok_zpsheuyp6tz.jpg)
+![Ragnarok](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Ragnarok_zpspzfxzy0p.jpg)
 
 ## Slicer
 
