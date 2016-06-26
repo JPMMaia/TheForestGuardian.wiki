@@ -1,4 +1,12 @@
-The game takes place in a huge forest.
+The game takes place in a huge forest. The terrain was shaped using the Unreal Engine terrain tools and foliage was instanced using the foliage tools. All these assets were exported from the Unreal Engine 4 Kite Demo. The assets used include:
+
+* Hill tree
+* Tall hill tree
+* Scots pine
+* Boulder
+* 3 types of Ferns
+* Grass
+* 2 types of heather clumps
 
 ## Top View:
 
