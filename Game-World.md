@@ -12,7 +12,7 @@ The game takes place in a huge forest.
 
 ## Refugee
 
-![Refugee](http://s529.photobucket.com/user/JPMMaia/media/DJCO/Terrain1_zps5prqptsp.png.html)
+![Refugee](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain1_zps5prqptsp.png)
 
 ## Forest
 
