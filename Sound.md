@@ -25,6 +25,15 @@ Night:
 
 ### Lake
 
+Day:
+* Ducks (2)
+* Swans (2)
+* Lake day ambient
+
+Night:
+* Frogs (3)
+* Lake night ambient
+
 ## Characters
 
 ### Tork
