@@ -39,5 +39,8 @@ The lake gives the forest a different look and feel. Near the lake there's a por
 
 ## Crystal Prison
 
+This area was planned but it wasn't implemented. There would be a massive building with a lot of crystals. This was a place where Tork would be taken after reading her grandfather's letter.
+
 ## Final encounter place
 
+This would be the place of the encounter with a final boss. In addition, the grandfather would be imprisoned in this location.
