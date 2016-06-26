@@ -22,14 +22,20 @@ The game takes place in a huge forest. The terrain was shaped using the Unreal E
 
 ![Refugee](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain1_zps5prqptsp.png)
 
+The refugee is the home of Tork and her grandfather. This is where the game begins.
+
 ## Forest
 
 ![Forest 1](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain2_zpsl0snzleg.png)
 ![Forest 2](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain2.1_zpso3f9vwaw.png)
 
+This is the main part of the forest. It is densely populated with trees and flowers. There's a pebble path leading to the lake. This area is also populated with Quinns.
+
 ## Lake
 
 ![Lake](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain3_zpsu0jr5egt.png)
+
+The lake gives the forest a Near the lake there's a portal spawing enemies. 
 
 ## Crystal Prison
 
