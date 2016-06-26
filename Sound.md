@@ -8,7 +8,7 @@ Here's the example of the implementation of forest night animals sound cue:
 
 In this example, for each 3 to 7 seconds (delay node), a new sound is selected (random node). This sound is modified by the modulator mode which varies its pitch in the range [0.5, 1.5] and its volume in [0.95, 2.0].
 
-If the day state is night, then, in addition to the forest night animals sound cue, there is a main night ambient sound which is playing in loop.
+In addition to this sound cue, there's a main ambient sound cue which is playing in loop.
 
 # Sounds list
 
