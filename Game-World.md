@@ -35,7 +35,7 @@ This is the main part of the forest. It is densely populated with trees and flow
 
 ![Lake](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Terrain3_zpsu0jr5egt.png)
 
-The lake gives the forest a Near the lake there's a portal spawing enemies. 
+The lake gives the forest a different look and feel. Near the lake there's a portal spawning enemies. In addition, this is the place where Tork finds her grandfather's letter.
 
 ## Crystal Prison
 
