@@ -26,4 +26,4 @@
 
 # Buildings
 
-![Building 1](https://drive.google.com/open?id=0B9LSVJFuLL2IaTNqT19FWXV5aVE)
+![Building 1](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Building1_zps4bcsgldg.jpeg)
