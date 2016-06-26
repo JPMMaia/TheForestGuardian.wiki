@@ -25,3 +25,5 @@
 ## Slicer
 
 # Buildings
+
+![Building 1](https://drive.google.com/open?id=0B9LSVJFuLL2IaTNqT19FWXV5aVE)
