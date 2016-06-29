@@ -2,13 +2,13 @@
 
 ## Kitsune
 
-![Kitsune mask](https://snag.gy/WPx64d.jpg)
+![Kitsune mask](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Kitsune_zpspuifgtov.png)
 
 Kitsune is a misterious mask that Tork must find. It gives magic powers to the user, allowing them to feel the evil presences of the forest.
 
 ## Grandfather Letter
 
-![Grandfather letter](https://snag.gy/E8At9M.jpg)
+![Grandfather letter](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Grandfather%20Letter_zpsso1juqkm.png)
 
 This letter is written by the grand father of Tork. Here's the full content:
 
@@ -19,13 +19,13 @@ Search for the mask, Kisune, and the truth will body in your eyes, it will have 
 
 ## Ragnarok
 
-![ragnarok bow](https://snag.gy/vtmu90.jpg)
+![ragnarok bow](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Ragnarok_zpspzfxzy0p.jpg)
 
 Ragnarok is the bow used by Tork, the main character.
 
 ## Slicer
 
-![Slicer sword](https://snag.gy/2yxwzR.jpg)
+![Slicer sword](http://i529.photobucket.com/albums/dd332/JPMMaia/DJCO/Slicer_zps3pnw21ny.jpg)
 
 Slicer is type of sword used by the Quinns.
 
