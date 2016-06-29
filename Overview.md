@@ -4,9 +4,8 @@ The game begins at her mountain refugee. The player should follow the magic ligh
 
 She will also encounter an evil portal, that must be destroyed the soonest as possible, as it spawns new enemies!
 
-If Tork survives all these encounters, she will find next to the portal a letter written by her grandfather:
+If Tork survives all these encounters, she will find next to the portal a letter written by her grandfather. At this time, Tork is assured that she must rescue her grandfather!
 
-"
+At this moment, Tork is surrounded by enemies and she is forced to surrender. She is taken into a prison, but the mask helps her to escape. Tork sneaks through all the enemies and returns to the forest. After that, she makes a plan and finally goes on the mission to recue her grandfather!
 
-"
-
+But the way is not so easy... Her grandfather is being imprisoned by a great evil... Will she survive the journey and accomplish her mission?
