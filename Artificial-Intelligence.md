@@ -10,11 +10,13 @@ The other AI is very complex and is endowed with a sight perception that grants 
 
 
 ## No Enemy in sight
-When no nearby enemy is seen the AI just kind of patrols the area around
+When no nearby enemy is seen the AI just kind of patrols the area around.
+
 ![BT no enemy](https://snag.gy/qcztw2.jpg)
 
 ## Enemy in sight
 When there is an enemy in sight there are several things it can do depending on a set of variables.
+
 ![BT Enemy in sight](https://snag.gy/3X6Bcr.jpg)
 
 ### 1. Under Attack
