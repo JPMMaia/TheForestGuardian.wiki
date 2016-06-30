@@ -9,6 +9,6 @@
     6. [Game Engine](Game-Engine)
     7. [Concept Art](Concept-Art)
     8. [Sound Design](Sound)
-    9. [Artificial Intelligence)(Artificial-Intelligence)
+    9. [Artificial Intelligence](Artificial-Intelligence)
 4. [Video](Video)
 5. [Download](Download)
