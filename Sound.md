@@ -17,7 +17,8 @@ In addition to this sound cue, there's a main ambient sound cue which is playing
 ### Forest
 
 Day:
-* Birds (singing, flapping)
+* [Birds (singing, flapping)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Birds.wav)
+* <a href="https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Birds.wav" target="_blank">Birds (singing, flapping)</a>
 * Crows (2)
 * Eagle
 * Woodpecker (2)
@@ -99,3 +100,5 @@ Night:
 * Close inventory
 * Button hover
 * Button click
+
+[baseURL]: https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/
