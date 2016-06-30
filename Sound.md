@@ -10,7 +10,7 @@ In this example, for each 3 to 7 seconds (delay node), a new sound is selected (
 
 In addition to this sound cue, there's a main ambient sound cue which is playing in loop.
 
-Forest sound sample: [forest sample](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/forest%20sample.wav)
+Some sounds have samples like [this forest sound sample](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/forest%20sample.wav).
 
 # Sounds list
 
