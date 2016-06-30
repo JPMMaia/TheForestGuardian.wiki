@@ -10,6 +10,8 @@ In this example, for each 3 to 7 seconds (delay node), a new sound is selected (
 
 In addition to this sound cue, there's a main ambient sound cue which is playing in loop.
 
+Forest sound sample: [forest sample](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/forest%20sample.wav)
+
 # Sounds list
 
 ## Ambients
@@ -17,13 +19,15 @@ In addition to this sound cue, there's a main ambient sound cue which is playing
 ### Forest
 
 Day:
-* [Birds (singing, flapping)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Birds.wav)
-* <a href="https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Birds.wav" target="_blank">Birds (singing, flapping)</a>
-* Crows (2)
-* Eagle
-* Woodpecker (2)
+* [Birds (singing)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Birds.wav)
+* [Birds (flapping)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_BirdsFlapping.wav)
+* [Crows (1)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Crows1.wav)
+* [Crows (2)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Crows2.wav)
+* [Eagle](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Eagle.wav)
+* [Woodpecker (1)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Woodpecker1.wav)
+* [Woodpecker (2)](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_Woodpecker2.wav)
 * Wind
-* Forest day ambient
+* [Forest day ambient](https://web.fe.up.pt/~ei11103/The%20Forest%20Guardian/Sounds/Ambients/Forest/Day/SW_MainForestDay.wav)
 
 Night:
 * Bats (2)
