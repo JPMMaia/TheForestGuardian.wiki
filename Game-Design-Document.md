@@ -9,3 +9,4 @@
 1. [Game Engine](https://github.com/JPMMaia/TheForestGuardian/wiki/Game-Engine)
 1. [Concept Art](https://github.com/JPMMaia/TheForestGuardian/wiki/Concept-Art)
 1. [Sound Design](https://github.com/JPMMaia/TheForestGuardian/wiki/Sound)
+1. [Artificial Intelligence](https://github.com/JPMMaia/TheForestGuardian/wiki/Artificial Intelligence)
